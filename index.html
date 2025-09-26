@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peptide Apotheca - Science Meets Rejuvenation</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#F4C430',
+                        secondary: '#8B7355'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .hero-bg {
+            background-image: url('https://readdy.ai/api/search-image?query=luxury%20peptide%20skincare%20serum%20bottles%20on%20dark%20scientific%20laboratory%20background%20with%20soft%20lighting%20and%20molecular%20structures%20creating%20sophisticated%20wellness%20atmosphere%20with%20premium%20glass%20containers%20and%20elegant%20shadows&width=1920&height=800&seq=hero1&orientation=landscape');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .testimonial-card {
+            backdrop-filter: blur(10px);
+            background: rgba(40, 40, 40, 0.8);
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #F4C430;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-900 text-white min-h-screen">
+    <header class="bg-gray-800/90 backdrop-blur-md border-b border-gray-700 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-8">
+                    <h1 class="font-['Pacifico'] text-2xl text-primary">logo</h1>
+                    <nav class="hidden md:flex items-center space-x-8">
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">Products</a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">Science</a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">About</a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">Reviews</a>
+                    </nav>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="w-6 h-6 flex items-center justify-center">
+                        <i class="ri-search-line text-gray-300 hover:text-white cursor-pointer"></i>
+                    </div>
+                    <div class="w-6 h-6 flex items-center justify-center">
+                        <i class="ri-user-line text-gray-300 hover:text-white cursor-pointer"></i>
+                    </div>
+                    <div class="w-6 h-6 flex items-center justify-center relative">
+                        <i class="ri-shopping-cart-line text-gray-300 hover:text-white cursor-pointer"></i>
+                        <span class="absolute -top-2 -right-2 bg-primary text-gray-900 text-xs rounded-full w-5 h-5 flex items-center justify-center font-medium">2</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-bg relative min-h-[80vh] flex items-center">
+            <div class="absolute inset-0 bg-gradient-to-r from-gray-900/90 via-gray-900/60 to-transparent"></div>
+            <div class="relative max-w-7xl mx-auto px-6 py-20 w-full">
+                <div class="max-w-2xl">
+                    <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                        PEPTIDE<br>
+                        <span class="text-primary">APOTHECA</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl text-gray-300 mb-8 font-light">
+                        SCIENCE MEETS REJUVENATION
+                    </p>
+                    <div class="bg-primary text-gray-900 px-6 py-3 rounded-lg inline-block mb-8 font-semibold">
+                        FLASH SALE: 20% off all Anti-Aging Kits!
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-primary text-gray-900 px-8 py-4 !rounded-button font-semibold hover:bg-yellow-400 transition-colors whitespace-nowrap">
+                            Shop Collection
+                        </button>
+                        <button class="border border-white text-white px-8 py-4 !rounded-button font-semibold hover:bg-white hover:text-gray-900 transition-colors whitespace-nowrap">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-800">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold mb-4">Curated Product Highlights</h2>
+                    <p class="text-gray-400 text-lg">Discover our scientifically-backed peptide formulations</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="product-card bg-gray-700 rounded-xl overflow-hidden">
+                        <div class="aspect-square bg-gray-600 relative overflow-hidden">
+                            <img src="https://readdy.ai/api/search-image?query=premium%20youth%20serum%20bottle%20with%20peptide%20formula%20on%20clean%20minimalist%20background%20with%20soft%20lighting%20showcasing%20luxury%20skincare%20product%20photography%20style&width=400&height=400&seq=product1&orientation=squarish"
+                                alt="Youth Serum" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Youth Serum</h3>
+                            <p class="text-gray-400 text-sm mb-4">Advanced peptide complex for cellular renewal and anti-aging benefits</p>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-2xl font-bold text-primary">$98.00</span>
+                                <div class="flex text-yellow-400">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                            </div>
+                            <button class="w-full bg-primary text-gray-900 py-3 !rounded-button font-semibold hover:bg-yellow-400 transition-colors whitespace-nowrap">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card bg-gray-700 rounded-xl overflow-hidden">
+                        <div class="aspect-square bg-gray-600 relative overflow-hidden">
+                            <img src="https://readdy.ai/api/search-image?query=trademark%20boosters%20peptide%20skincare%20bottle%20with%20scientific%20formula%20on%20elegant%20background%20showcasing%20premium%20wellness%20product%20with%20sophisticated%20lighting&width=400&height=400&seq=product2&orientation=squarish"
+                                alt="Trademark Boosters" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Trademark Boosters</h3>
+                            <p class="text-gray-400 text-sm mb-4">Blend of bioactive peptides designed for enhanced skin elasticity</p>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-2xl font-bold text-primary">$125.00</span>
+                                <div class="flex text-yellow-400">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-line"></i>
+                                </div>
+                            </div>
+                            <button class="w-full bg-primary text-gray-900 py-3 !rounded-button font-semibold hover:bg-yellow-400 transition-colors whitespace-nowrap">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card bg-gray-700 rounded-xl overflow-hidden">
+                        <div class="aspect-square bg-gray-600 relative overflow-hidden">
+                            <img src="https://readdy.ai/api/search-image?query=radiance%20cream%20luxury%20skincare%20jar%20with%20peptide%20ingredients%20on%20clean%20background%20featuring%20premium%20packaging%20and%20elegant%20product%20photography&width=400&height=400&seq=product3&orientation=squarish"
+                                alt="Radiance Cream" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Radiance Cream</h3>
+                            <p class="text-gray-400 text-sm mb-4">Luxurious moisturizer with targeted rejuvenation peptides</p>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-2xl font-bold text-primary">$89.00</span>
+                                <div class="flex text-yellow-400">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                            </div>
+                            <button class="w-full bg-primary text-gray-900 py-3 !rounded-button font-semibold hover:bg-yellow-400 transition-colors whitespace-nowrap">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card bg-gray-700 rounded-xl overflow-hidden">
+                        <div class="aspect-square bg-gray-600 relative overflow-hidden">
+                            <img src="https://readdy.ai/api/search-image?query=rejuvenate%20cream%20premium%20skincare%20container%20with%20advanced%20peptide%20formula%20on%20sophisticated%20background%20showcasing%20luxury%20wellness%20product%20design&width=400&height=400&seq=product4&orientation=squarish"
+                                alt="Rejuvenate Cream" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Rejuvenate Cream</h3>
+                            <p class="text-gray-400 text-sm mb-4">Intensive repair formula with multi-peptide complex</p>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-2xl font-bold text-primary">$145.00</span>
+                                <div class="flex text-yellow-400">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                            </div>
+                            <button class="w-full bg-primary text-gray-900 py-3 !rounded-button font-semibold hover:bg-yellow-400 transition-colors whitespace-nowrap">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-900">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div class="aspect-video bg-gray-700 rounded-xl overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=modern%20scientific%20laboratory%20with%20clean%20white%20surfaces%20and%20advanced%20equipment%20for%20peptide%20research%20featuring%20minimalist%20design%20and%20professional%20lighting%20showcasing%20cutting%20edge%20skincare%20development&width=600&height=400&seq=lab1&orientation=landscape"
+                            alt="Our Laboratory" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div>
+                        <h2 class="text-4xl font-bold mb-6">OUR Philosophy</h2>
+                        <p class="text-gray-300 text-lg mb-8 leading-relaxed">
+                            Blending cutting-edge peptide research with luxurious, bespoke bio-science of true wellness.
+                        </p>
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-6 h-6 flex items-center justify-center flex-shrink-0 mt-1">
+                                    <i class="ri-microscope-line text-primary"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold mb-2">Scientific Excellence</h3>
+                                    <p class="text-gray-400">Advanced peptide formulations backed by clinical research</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="w-6 h-6 flex items-center justify-center flex-shrink-0 mt-1">
+                                    <i class="ri-leaf-line text-primary"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold mb-2">Natural Luxury</h3>
+                                    <p class="text-gray-400">Premium ingredients sourced for maximum efficacy and purity</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="w-6 h-6 flex items-center justify-center flex-shrink-0 mt-1">
+                                    <i class="ri-heart-line text-primary"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold mb-2">Personalized Care</h3>
+                                    <p class="text-gray-400">Bespoke solutions tailored to individual skin needs</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-800">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold mb-4">Social Proof</h2>
+                    <p class="text-gray-400 text-lg">What our customers are saying</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="testimonial-card rounded-xl p-6 border border-gray-600">
+                        <div class="flex items-center mb-4">
+                            <img src="https://readdy.ai/api/search-image?query=professional%20woman%20headshot%20with%20natural%20makeup%20and%20glowing%20skin%20smiling%20confidently%20against%20neutral%20background%20showcasing%20healthy%20skincare%20results&width=80&height=80&seq=testimonial1&orientation=squarish"
+                                alt="Sarah Mitchell" class="w-12 h-12 rounded-full object-cover mr-4">
+                            <div>
+                                <h4 class="font-semibold">Sarah Mitchell</h4>
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 italic">"My skin never felt better! The Youth Serum has completely transformed my skincare routine."</p>
+                    </div>
+
+                    <div class="testimonial-card rounded-xl p-6 border border-gray-600">
+                        <div class="flex items-center mb-4">
+                            <img src="https://readdy.ai/api/search-image?query=mature%20elegant%20woman%20with%20radiant%20skin%20and%20sophisticated%20appearance%20smiling%20warmly%20showcasing%20anti%20aging%20skincare%20benefits&width=80&height=80&seq=testimonial2&orientation=squarish"
+                                alt="Jennifer Adams" class="w-12 h-12 rounded-full object-cover mr-4">
+                            <div>
+                                <h4 class="font-semibold">Jennifer Adams</h4>
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 italic">"The science behind these products is incredible. I can see visible results after just 3 weeks."</p>
+                    </div>
+
+                    <div class="testimonial-card rounded-xl p-6 border border-gray-600">
+                        <div class="flex items-center mb-4">
+                            <img src="https://readdy.ai/api/search-image?query=young%20professional%20woman%20with%20clear%20glowing%20skin%20and%20natural%20beauty%20smiling%20confidently%20representing%20successful%20skincare%20transformation&width=80&height=80&seq=testimonial3&orientation=squarish"
+                                alt="Emma Thompson" class="w-12 h-12 rounded-full object-cover mr-4">
+                            <div>
+                                <h4 class="font-semibold">Emma Thompson</h4>
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 italic">"Luxury meets effectiveness. These peptide formulas are worth every penny for the results they deliver."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-900">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold mb-4">Storytelling Section</h2>
+                    <p class="text-gray-400 text-lg">Real transformations from real people</p>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <div class="bg-gray-800 rounded-xl p-8 border border-gray-700">
+                        <div class="flex items-center mb-6">
+                            <img src="https://readdy.ai/api/search-image?query=middle%20aged%20woman%20with%20vibrant%20healthy%20skin%20and%20confident%20smile%20showcasing%20skincare%20transformation%20results%20with%20natural%20lighting&width=80&height=80&seq=story1&orientation=squarish"
+                                alt="Lisa Rodriguez" class="w-16 h-16 rounded-full object-cover mr-4">
+                            <div>
+                                <h3 class="text-xl font-semibold">Lisa Rodriguez</h3>
+                                <div class="flex text-yellow-400">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 text-lg italic mb-6">"My skin never felt better!"</p>
+                        <div class="space-y-4 text-gray-400">
+                            <div>
+                                <h4 class="font-semibold text-white mb-2">FAQ</h4>
+                                <p>How long did it take to see results?</p>
+                                <p class="text-primary">Just 2 weeks with the Youth Serum and Radiance Cream combination.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-white mb-2">Because Results</h4>
+                                <p>My fine lines are visibly reduced and my skin feels firmer than it has in years. The peptide technology really works.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-800 rounded-xl p-8 border border-gray-700">
+                        <div class="flex items-center mb-6">
+                            <img src="https://readdy.ai/api/search-image?query=professional%20businesswoman%20with%20radiant%20complexion%20and%20youthful%20appearance%20smiling%20warmly%20demonstrating%20premium%20skincare%20benefits&width=80&height=80&seq=story2&orientation=squarish"
+                                alt="Maria Chen" class="w-16 h-16 rounded-full object-cover mr-4">
+                            <div>
+                                <h3 class="text-xl font-semibold">Maria Chen</h3>
+                                <div class="flex text-yellow-400">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 text-lg italic mb-6">"The science behind these products is remarkable!"</p>
+                        <div class="space-y-4 text-gray-400">
+                            <div>
+                                <h4 class="font-semibold text-white mb-2">FAQ</h4>
+                                <p>What makes these peptides different?</p>
+                                <p class="text-primary">The bioavailability and molecular structure are optimized for deeper penetration.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-white mb-2">Because Results</h4>
+                                <p>As a biochemist, I appreciate the research quality. My skin texture and elasticity have improved dramatically.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-12">
+                    <button class="bg-primary text-gray-900 px-8 py-4 !rounded-button font-semibold hover:bg-yellow-400 transition-colors whitespace-nowrap">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gradient-to-r from-gray-800 to-gray-700">
+            <div class="max-w-4xl mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold mb-6">Ready to Transform Your Skin?</h2>
+                <p class="text-xl text-gray-300 mb-8">Join thousands of satisfied customers who have discovered the power of peptide science</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-primary text-gray-900 px-8 py-4 !rounded-button font-semibold hover:bg-yellow-400 transition-colors whitespace-nowrap">
+                        Shop Now
+                    </button>
+                    <button class="border border-white text-white px-8 py-4 !rounded-button font-semibold hover:bg-white hover:text-gray-900 transition-colors whitespace-nowrap">
+                        View Science
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 border-t border-gray-700 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-['Pacifico'] text-2xl text-primary mb-4">logo</h3>
+                    <p class="text-gray-400 mb-6">Science meets rejuvenation in every bottle. Premium peptide skincare for transformative results.</p>
+                    <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-facebook-fill text-gray-400 hover:text-primary cursor-pointer"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-instagram-line text-gray-400 hover:text-primary cursor-pointer"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-twitter-line text-gray-400 hover:text-primary cursor-pointer"></i>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Products</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Youth Serum</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Trademark Boosters</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Radiance Cream</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Rejuvenate Cream</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Science</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Reviews</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Shipping</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Returns</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Peptide Apotheca. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script id="navigation-interactions">
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.querySelector('[data-mobile-menu]');
+            const mobileMenu = document.querySelector('[data-mobile-menu-content]');
+
+            if (mobileMenuButton && mobileMenu) {
+                mobileMenuButton.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+        });
+    </script>
+
+    <script id="product-interactions">
+        document.addEventListener('DOMContentLoaded', function() {
+            const productCards = document.querySelectorAll('.product-card');
+
+            productCards.forEach(card => {
+                const addToCartBtn = card.querySelector('button');
+
+                if (addToCartBtn) {
+                    addToCartBtn.addEventListener('click', function() {
+                        const productName = card.querySelector('h3').textContent;
+
+                        this.textContent = 'Added!';
+                        this.classList.add('bg-green-500');
+                        this.classList.remove('bg-primary', 'hover:bg-yellow-400');
+
+                        setTimeout(() => {
+                            this.textContent = 'Add to Cart';
+                            this.classList.remove('bg-green-500');
+                            this.classList.add('bg-primary', 'hover:bg-yellow-400');
+                        }, 2000);
+                    });
+                }
+            });
+        });
+    </script>
+
+    <script id="scroll-animations">
+        document.addEventListener('DOMContentLoaded', function() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            const animatedElements = document.querySelectorAll('.product-card, .testimonial-card');
+            animatedElements.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+
+</html>
